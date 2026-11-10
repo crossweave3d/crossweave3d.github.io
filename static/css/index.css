@@ -148,8 +148,7 @@ body {
 .publication-authors {
 }
 
-.publication-authors a,
-.publication-authors .author-name {
+.publication-authors a {
    color: var(--accent) !important;
 }
 
